@@ -103,6 +103,7 @@ Everyday DBA checks and housekeeping.
 
 | Script | Language | Description | Versions |
 |---|---|---|---|
+| [`daily_health_check.sql`](general/daily_health_check.sql) | SQL | Ten checks in one run: instances and PDBs, alert log ORA- errors, tablespace and FRA usage, last 24 h of backups, invalid objects, blocking sessions, current waits, Data Guard lag (Script of the Week #6) | 12.2, 19c, 21c |
 | [`db_instance_overview.sql`](general/db_instance_overview.sql) | SQL | Database role and modes, RAC instances, PDBs, key settings, last patches | 19c, 21c |
 | [`alert_log_errors.sql`](general/alert_log_errors.sql) | SQL | Alert log errors for the last N hours via SQL, with a count by ORA- code | 19c, 21c |
 | [`tablespace_usage.sql`](general/tablespace_usage.sql) | SQL | Tablespace size, used and free space with autoextend limits (run in each PDB) | 12c, 19c, 21c |
