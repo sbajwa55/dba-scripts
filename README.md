@@ -61,6 +61,7 @@ Tuning is split in two: **instance tuning** (the whole database: waits, memory, 
 | [`redo_and_io_latency.sql`](tuning/instance/redo_and_io_latency.sql) | SQL | Read/write ms per tablespace and datafile, commit latency, redo log size and switch rate | 19c, 21c |
 | [`ash_top_activity.sql`](tuning/instance/ash_top_activity.sql) | SQL | Last N minutes from ASH by wait class, event, SQL_ID, module and session — **Diagnostics Pack** | 19c, 21c |
 | [`awr_load_profile_trend.sql`](tuning/instance/awr_load_profile_trend.sql) | SQL | Per-snapshot load: active sessions, CPU, IOPS, redo, transactions, executions — **Diagnostics Pack** | 19c, 21c |
+| [`undo_snapshot_too_old.sql`](tuning/instance/undo_snapshot_too_old.sql) | SQL | ORA-01555 snapshot too old: undo settings, when it hit, longest query vs undo kept, suggested undo_retention and size, the SQL behind it, Cartesian joins, stale stats (Script of the Week #7) | 12.2, 19c, 21c |
 
 ### SQL tuning — [`tuning/sql/`](tuning/sql)
 

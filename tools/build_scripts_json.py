@@ -51,6 +51,7 @@ WHERE = {
     "redo_and_io_latency.sql": "Each instance, CDB$ROOT or non-CDB",
     "top_sql_and_active_sessions.sql": "CDB$ROOT or non-CDB",
     "wait_events_exadata_offload.sql": "CDB$ROOT or non-CDB",
+    "undo_snapshot_too_old.sql": "Each instance, CDB$ROOT or non-CDB",
     "index_usage.sql": "The PDB that holds the schema",
     "sql_details.sql": "The PDB where the SQL runs",
     "sql_plan_history.sql": "CDB$ROOT or non-CDB",
