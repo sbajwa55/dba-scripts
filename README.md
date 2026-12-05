@@ -57,6 +57,7 @@ Tuning is split in two: **instance tuning** (the whole database: waits, memory, 
 | [`top_sql_and_active_sessions.sql`](tuning/instance/top_sql_and_active_sessions.sql) | SQL | Active sessions by wait event, blocking sessions, top SQL with Exadata offload % | 19c, 21c |
 | [`wait_events_exadata_offload.sql`](tuning/instance/wait_events_exadata_offload.sql) | SQL | Time model, top wait events, Exadata Smart Scan and storage index efficiency | 19c, 21c |
 | [`blocking_lock_tree.sql`](tuning/instance/blocking_lock_tree.sql) | SQL | Who blocks whom as a tree, locked objects, and the KILL command for the root blocker (printed, not run) | 19c, 21c |
+| [`table_lock_holders.sql`](tuning/instance/table_lock_holders.sql) | SQL | ORA-00054 resource busy: who holds a lock on one table, what they run, open transaction age and size, kill-or-wait hint, who is queued behind them (Script of the Week #8) | 12.2, 19c, 21c |
 | [`memory_advisors.sql`](tuning/instance/memory_advisors.sql) | SQL | SGA components, SGA and PGA target advice, PGA over-allocation, automatic resize operations | 19c, 21c |
 | [`redo_and_io_latency.sql`](tuning/instance/redo_and_io_latency.sql) | SQL | Read/write ms per tablespace and datafile, commit latency, redo log size and switch rate | 19c, 21c |
 | [`ash_top_activity.sql`](tuning/instance/ash_top_activity.sql) | SQL | Last N minutes from ASH by wait class, event, SQL_ID, module and session — **Diagnostics Pack** | 19c, 21c |

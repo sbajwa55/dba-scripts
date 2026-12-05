@@ -47,6 +47,7 @@ WHERE = {
     "ash_top_activity.sql": "CDB$ROOT or non-CDB",
     "awr_load_profile_trend.sql": "CDB$ROOT or non-CDB",
     "blocking_lock_tree.sql": "CDB$ROOT or non-CDB",
+    "table_lock_holders.sql": "The PDB that holds the table",
     "memory_advisors.sql": "Each instance, CDB$ROOT or non-CDB",
     "redo_and_io_latency.sql": "Each instance, CDB$ROOT or non-CDB",
     "top_sql_and_active_sessions.sql": "CDB$ROOT or non-CDB",
